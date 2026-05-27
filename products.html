@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — ApexLaptops</title>
+  <link rel="stylesheet" href="shared.css" />
+  <link rel="stylesheet" href="products.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <polygon points="20,4 36,34 4,34" fill="none" stroke="white" stroke-width="2.5"/>
+        <polygon points="20,10 30,34 10,34" fill="rgba(255,255,255,0.18)" stroke="white" stroke-width="1.5"/>
+      </svg>
+      <span class="nav-logo-text"><span>Apex</span>Laptops</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" aria-current="page" class="active">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="btn-contact">Contact Us</a></li>
+    </ul>
+    <div class="nav-search">
+      <input type="search" placeholder="Search..." aria-label="Search" />
+      <button type="button" aria-label="Submit search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN ===== -->
+  <main>
+
+    <!-- Page Header -->
+    <div class="products-header">
+      <h1>products</h1>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <button class="filter-chip active" type="button">All</button>
+      <button class="filter-chip" type="button">Office</button>
+      <button class="filter-chip" type="button">Gaming</button>
+      <button class="filter-chip" type="button">Under $1,500</button>
+      <button class="filter-chip" type="button">Under $2,000</button>
+    </div>
+
+    <!-- =============================================
+         OFFICE LAPTOPS
+         To add your own image, save your image file
+         in the same folder as this HTML file, then
+         replace the src="images/office-1.jpg" with
+         your actual filename, e.g. src="zenith.png"
+         ============================================= -->
+    <section class="category-section">
+      <div class="container">
+        <h2 class="category-title">Office laptops</h2>
+        <div class="products-grid">
+
+          <!-- OFFICE LAPTOP 1 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="office-1.png"
+              alt="Apex Zenith Ultrabook 13.3"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder office" style="display:none;">
+              💻<br><span style="font-size:0.65rem; margin-top:6px; color:#64748b;">Add image:<br>images/office-1.png</span>
+            </div>
+            <h3>Apex Zenith Ultrabook 13.3</h3>
+            <p class="specs">13.3-inch QHD+ | Core i7, 16GB RAM, 512GB SSD | $1,499</p>
+            <a href="contact.html" class="btn">Buy Now</a>
+          </div>
+
+          <!-- OFFICE LAPTOP 2 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="office-2.png"
+              alt="Apex Peak Pro 15.6"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder office" style="display:none;">
+              💻<br><span style="font-size:0.65rem; margin-top:6px; color:#64748b;">Add image:<br>images/office-2.png</span>
+            </div>
+            <h3>Apex Peak Pro 15.6</h3>
+            <p class="specs">15.6-inch | Core i7, 32GB RAM, 1TB SSD | $1,699</p>
+            <a href="contact.html" class="btn">Buy Now</a>
+          </div>
+
+          <!-- OFFICE LAPTOP 3 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="office-3.png"
+              alt="Apex Peak Convertible 14"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder office" style="display:none;">
+              💻<br><span style="font-size:0.65rem; margin-top:6px; color:#64748b;">Add image:<br>images/office-3.png</span>
+            </div>
+            <h3>Apex Peak Convertible 14</h3>
+            <p class="specs">14-inch | Core i5, 32GB RAM, 1TB SSD | $1,699</p>
+            <a href="contact.html" class="btn">Buy Now</a>
+          </div>
+
+          <!-- OFFICE LAPTOP 4 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="office-4.png"
+              alt="Apex Peak Convertible 14 (16GB)"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder office" style="display:none;">
+              💻<br><span style="font-size:0.65rem; margin-top:6px; color:#64748b;">Add image:<br>images/office-4.png</span>
+            </div>
+            <h3>Apex Peak Convertible 14</h3>
+            <p class="specs">14-inch | Core i5, 16GB RAM, 512GB SSD | $1,299</p>
+            <a href="contact.html" class="btn">Buy Now</a>
+          </div>
+
+          <!-- OFFICE LAPTOP 5 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="office-5.png"
+              alt="Apex Peak Convertible 14 (Slim)"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder office" style="display:none;">
+              💻<br><span style="font-size:0.65rem; margin-top:6px; color:#64748b;">Add image:<br>images/office-5.png</span>
+            </div>
+            <h3>Apex Peak Convertible 14</h3>
+            <p class="specs">14-inch | Core i5, 16GB RAM, 512GB SSD | $1,299</p>
+            <a href="contact.html" class="btn">Buy Now</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         GAMING LAPTOPS
+         Save your gaming images as images/gaming-1.jpg
+         through images/gaming-5.jpg (or use any name
+         and update the src attributes below).
+         ============================================= -->
+    <section class="category-section">
+      <div class="container">
+        <h2 class="category-title">Gaming laptops</h2>
+        <div class="products-grid">
+
+          <!-- GAMING LAPTOP 1 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="gaming-1.png"
+              alt="Apex Titan Gaming Pro"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder gaming" style="display:none;">
+              🎮<br><span style="font-size:0.65rem; margin-top:6px; color:#94a3b8;">Add image:<br>images/gaming-1.png</span>
+            </div>
+            <h3>Apex Titan Gaming Pro</h3>
+            <p class="specs">17.3-inch QHD+ 240Hz | RTX 4080, 64GB RAM, 2TB SSD | $2,699</p>
+            <a href="contact.html" class="btn">Configure &amp; Buy</a>
+          </div>
+
+          <!-- GAMING LAPTOP 2 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="gaming-2.png"
+              alt="Apex Nova Pulse 16"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder gaming" style="display:none;">
+              🎮<br><span style="font-size:0.65rem; margin-top:6px; color:#94a3b8;">Add image:<br>images/gaming-2.png</span>
+            </div>
+            <h3>Apex Nova Pulse 16</h3>
+            <p class="specs">16-inch QHD+ 240Hz | RTX 4070, 32GB RAM, 1TB SSD | $2,199</p>
+            <a href="contact.html" class="btn">Configure &amp; Buy</a>
+          </div>
+
+          <!-- GAMING LAPTOP 3 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="gaming-3.png"
+              alt="Apex Nova Bonte 15.6"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder gaming" style="display:none;">
+              🎮<br><span style="font-size:0.65rem; margin-top:6px; color:#94a3b8;">Add image:<br>images/gaming-3.png</span>
+            </div>
+            <h3>Apex Nova Bonte 15.6</h3>
+            <p class="specs">16-inch QHD+ 240Hz | RTX 4070, 1TB SSD | $2,199</p>
+            <a href="contact.html" class="btn">Configure &amp; Buy</a>
+          </div>
+
+          <!-- GAMING LAPTOP 4 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="gaming-4.png"
+              alt="Apex Nova Stealth 15.6"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder gaming" style="display:none;">
+              🎮<br><span style="font-size:0.65rem; margin-top:6px; color:#94a3b8;">Add image:<br>images/gaming-4.png</span>
+            </div>
+            <h3>Apex Nova Stealth 15.6</h3>
+            <p class="specs">15.6-inch | RTX 4060, 16GB RAM, 1TB SSD | $1,899</p>
+            <a href="contact.html" class="btn">Configure &amp; Buy</a>
+          </div>
+
+          <!-- GAMING LAPTOP 5 — replace src with your image filename -->
+          <div class="product-card">
+            <img
+              class="product-card-img"
+              src="gaming-5.png"
+              alt="Apex Nova Stealth 15.6 SE"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="product-card-placeholder gaming" style="display:none;">
+              🎮<br><span style="font-size:0.65rem; margin-top:6px; color:#94a3b8;">Add image:<br>images/gaming-5.png</span>
+            </div>
+            <h3>Apex Nova Stealth 15.6</h3>
+            <p class="specs">15.6-inch | RTX 4060, 16GB RAM, 1TB SSD | $1,899</p>
+            <a href="contact.html" class="btn">Configure &amp; Buy</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Load More -->
+    <div class="load-more-wrap">
+      <button class="btn-load-more" type="button">Load more &nbsp;+</button>
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p class="footer-copy">&copy; 2026 ApexLaptops. All rights reserved.</p>
+    <div class="footer-social">
+      <span>Social Media</span>
+      <a href="#" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.23 0z"/></svg>
+      </a>
+      <a href="#" aria-label="X (Twitter)">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+      <span class="footer-sparkle">✦</span>
+    </div>
+  </footer>
+
+  <script>
+    // Filter chip interactivity
+    const chips = document.querySelectorAll('.filter-chip');
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chips.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
